@@ -1,5 +1,5 @@
 #include<stdio.h>
 int main(){
-	printf(" ‘”√git\n");
+	printf(" ‘”√git°£\n");
 	return 0;
 }
